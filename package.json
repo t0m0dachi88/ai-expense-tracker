@@ -1,0 +1,11 @@
+{
+  "name": "ai-expense-tracker-groq",
+  "version": "1.1.0",
+  "description": "Groq-powered AI expense tracker with three modular tools.",
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^6.0.0"
+  }
+}
